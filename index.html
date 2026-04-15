@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" class=""><head><script>window.livecodes = window.livecodes || {};</script><title>Robbery bob Chapter 1</title><meta name="title" content="Robbery bob Chapter 1"><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="stylesheet" href="./style.css"><script src="https://cdn.jsdelivr.net/npm/es-module-shims@1.10.0/dist/es-module-shims.js" async=""></script><script type="importmap">{
+  "imports": {}
+}</script></head><body>
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robbery Bob: Chapter 1</title>
+    <link rel="stylesheet" href="style.css">
+
+
+
+    <div class="game-container">
+        <div id="main-menu" class="screen">
+            <h1 class="game-title">ROBBERY BOB</h1>
+            <p class="subtitle">CHAPTER 1:</p>
+            <div class="menu-buttons">
+                <button class="btn-main" onclick="showScreen('level-selector')">PLAY</button>
+                <button class="btn-main" onclick="showCheckpoint()">CHECK POINT</button>
+            </div>
+        </div>
+
+        <div id="level-selector" class="screen hidden">
+            <h2>SELECT LEVEL</h2>
+            <div class="level-grid">
+                <button class="lvl-btn" onclick="startGame(1)">1</button>
+                <button class="lvl-btn" onclick="startGame(2)">2</button>
+                <button class="lvl-btn" onclick="startGame(3)">3</button>
+            </div>
+            <button class="btn-back" onclick="showScreen('main-menu')">BACK</button>
+        </div>
+
+        <div id="game-screen" class="screen hidden">
+            <div class="game-header">
+                <span>Level: <b id="active-level">1</b></span>
+                <span>Points: <b id="current-score">0</b></span>
+            </div>
+            <div id="game-canvas">
+                <div id="bob-character"></div>
+                <div id="loot" class="item" onclick="collectPoint()">💰</div>
+                <div class="guard"></div>
+            </div>
+            <p class="hint">Cepat! Klik pada beg duit sebelum kantoi!</p>
+            <button class="btn-finish" onclick="finishLevel()">FINISH HEIST</button>
+        </div>
+
+        <div id="checkpoint-screen" class="screen hidden">
+            <h2>RECORDS &amp; POINTS</h2>
+            <div id="points-list" class="points-container">
+                </div>
+            <button class="btn-back" onclick="showScreen('main-menu')">BACK TO MENU</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+<script src="./script.js"></script></body></html>
